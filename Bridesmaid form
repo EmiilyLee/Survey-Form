@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Bridesmaid Form</h1> 
+    <p id="description">
+      Hi everyone, this form is to get an idea of what everyone is comfortable doing!
+    </p> 
+
+    <form id="survey-form">
+
+      <!-- Name -->
+      <label id="name-label" for="name">Name:</label>
+      <input 
+        type="text" 
+        id="name" 
+        name="name" 
+        placeholder="Enter your name" 
+        required
+      >
+
+      <!-- Email -->
+      <label id="email-label" for="email">Email:</label>
+      <input 
+        type="email" 
+        id="email" 
+        name="email" 
+        placeholder="Enter your email" 
+        required
+      > 
+
+      <!-- Number -->
+      <label id="number-label" for="number">How many events can you attend?</label>
+      <input 
+        type="number" 
+        id="number" 
+        min="0" 
+        max="9" 
+        placeholder="0-9"
+      >
+
+      <!-- Dropdown -->
+      <label for="dropdown">Dress Style Preference:</label>
+      <select id="dropdown">
+        <option value="long">Long Dress</option>
+        <option value="short">Short Dress</option>
+      </select>
+
+      <!-- Radio Buttons -->
+      <p>Are you okay with a destination bachelorette?</p>
+      <input type="radio" name="bachelorette" value="yes"> Yes
+      <input type="radio" name="bachelorette" value="no"> No
+
+      <!-- Checkboxes -->
+      <p>What are you comfortable helping with?</p>
+      <input type="checkbox" value="planning"> Planning  
+      <input type="checkbox" value="decor"> Decor  
+      <input type="checkbox" value="bridal-shower"> Bridal Shower  
+
+      <!-- Textarea -->
+      <p>Additional Comments:</p>
+      <textarea></textarea>
+
+      <!-- Submit -->
+      <button id="submit" type="submit">Submit</button>
+
+    </form>
+  </body>
+</html>
